@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adsterra Responsive Multi Ads</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 5px;
+      background: #f4f4f4;
+    }
+    .ads-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 5px;
+      justify-items: center;
+      align-items: center;
+    }
+    .ad-box {
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2px;
+    }
+    iframe {
+      max-width: 100% !important;
+      height: auto !important;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ads-grid">
+
+    <!-- Ad 1 -->
+    <div class="ad-box">
+      <script type="text/javascript">
+        atOptions = {
+          'key' : '3c3a169e086cc31752e0d9b24056f140',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script type="text/javascript" src="//www.highperformanceformat.com/3c3a169e086cc31752e0d9b24056f140/invoke.js"></script>
+    </div>
+
+    <!-- Ad 2 -->
+    <div class="ad-box">
+      <script type="text/javascript">
+        atOptions = {
+          'key' : '7149eeab766af2b499e8b25da010319a',
+          'format' : 'iframe',
+          'height' : 300,
+          'width' : 160,
+          'params' : {}
+        };
+      </script>
+      <script type="text/javascript" src="//www.highperformanceformat.com/7149eeab766af2b499e8b25da010319a/invoke.js"></script>
+    </div>
+
+    <!-- Ad 3 -->
+    <div class="ad-box">
+      <script type='text/javascript' src='//pl24987136.effectivegatecpm.com/42/21/2a/42212af094f06e391d75a521f3d3bae1.js'></script>
+    </div>
+
+    <!-- Ad 4 -->
+    <div class="ad-box">
+      <script async="async" data-cfasync="false" src="//pl24987173.effectivegatecpm.com/3182b618bb7709b45a408ac85aadff62/invoke.js"></script>
+      <div id="container-3182b618bb7709b45a408ac85aadff62"></div>
+    </div>
+
+    <!-- Ad 5 -->
+    <div class="ad-box">
+      <script type="text/javascript">
+        atOptions = {
+          'key' : 'e445db0f2aeafb56afca9ca2a1a7d09c',
+          'format' : 'iframe',
+          'height' : 60,
+          'width' : 468,
+          'params' : {}
+        };
+      </script>
+      <script type="text/javascript" src="//www.highperformanceformat.com/e445db0f2aeafb56afca9ca2a1a7d09c/invoke.js"></script>
+    </div>
+
+    <!-- Ad 6 -->
+    <div class="ad-box">
+      <script type="text/javascript">
+        atOptions = {
+          'key' : '14f72c78d2da27d8791aa754878906b6',
+          'format' : 'iframe',
+          'height' : 250,
+          'width' : 300,
+          'params' : {}
+        };
+      </script>
+      <script type="text/javascript" src="//www.highperformanceformat.com/14f72c78d2da27d8791aa754878906b6/invoke.js"></script>
+    </div>
+
+    <!-- Ad 7 -->
+    <div class="ad-box">
+      <script type="text/javascript">
+        atOptions = {
+          'key' : '7149eeab766af2b499e8b25da010319a',
+          'format' : 'iframe',
+          'height' : 300,
+          'width' : 160,
+          'params' : {}
+        };
+      </script>
+      <script type="text/javascript" src="//www.highperformanceformat.com/7149eeab766af2b499e8b25da010319a/invoke.js"></script>
+    </div>
+
+    <!-- Ad 8 -->
+    <div class="ad-box">
+      <script type="text/javascript">
+        atOptions = {
+          'key' : '5c4aea6611720f2f0553979ee055a8ec',
+          'format' : 'iframe',
+          'height' : 50,
+          'width' : 320,
+          'params' : {}
+        };
+      </script>
+      <script type="text/javascript" src="//www.highperformanceformat.com/5c4aea6611720f2f0553979ee055a8ec/invoke.js"></script>
+    </div>
+
+  </div>
+
+</body>
+</html>
